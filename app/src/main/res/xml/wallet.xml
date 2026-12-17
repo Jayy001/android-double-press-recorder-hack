@@ -1,0 +1,5 @@
+<quickaccesswallet-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="dev.skii.powerrec.CameraTrigger"
+    android:targetActivity="dev.skii.powerrec.CameraTrigger"
+    android:shortcutShortLabel="@string/rec_short"
+    android:shortcutLongLabel="@string/rec_long"/>
